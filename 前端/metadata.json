@@ -1,0 +1,5 @@
+{
+  "name": "手写数字识别实验",
+  "description": "基于深度学习的手写数字识别可视化实验平台，具备实时输入处理与模型激活可视化功能。",
+  "requestFramePermissions": []
+}
